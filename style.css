@@ -1,0 +1,18 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #fafafa;
+}
+
+#drum-kit {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+#drum-kit button {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
